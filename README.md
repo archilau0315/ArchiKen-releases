@@ -24,3 +24,11 @@ This repository hosts **desktop installers only**. Source code is private.
 ```powershell
 Get-FileHash .\ArchiKen-Setup-0.2.3.exe -Algorithm SHA256
 ```
+
+## 许可 / License
+
+ArchiKen 为专有软件，版权所有 © 2026 kbitai.com.cn，保留所有权利。
+安装目录 `resources\` 下随附 `LICENSE.txt`（许可协议）与 `THIRD-PARTY-LICENSES.txt`（第三方开源组件声明）。
+在线版：https://www.kbitai.com.cn/aitools/archiken/licenses.html
+
+ArchiKen is proprietary software, © 2026 kbitai.com.cn. `LICENSE.txt` and `THIRD-PARTY-LICENSES.txt` are bundled under the installation `resources` folder.
