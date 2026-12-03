@@ -7,7 +7,7 @@ This repository hosts **desktop installers only**. Source code is private.
 
 前往 Releases 页面下载最新版 / Go to the Releases page:
 
-- `ArchiKen-Setup-0.2.3.exe` — Windows 10/11 x64，约 191 MB
+- `ArchiKen-Setup-0.2.4.exe` — Windows 10/11 x64，约 191 MB
 - `latest.yml` — 自动更新元数据 / auto-update metadata
 
 系统要求 / Requirements：Windows 10 / 11 64 位，建议 8 GB 以上内存。
@@ -22,7 +22,7 @@ This repository hosts **desktop installers only**. Source code is private.
 ## 校验 / Verify
 
 ```powershell
-Get-FileHash .\ArchiKen-Setup-0.2.3.exe -Algorithm SHA256
+Get-FileHash .\ArchiKen-Setup-0.2.4.exe -Algorithm SHA256
 ```
 
 ## 许可 / License
